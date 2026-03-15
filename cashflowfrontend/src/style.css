@@ -1,0 +1,158 @@
+body{
+    background-color:black;
+    color:peachpuff;
+}
+
+/* Main wrapper */
+#cashflow-hero {
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+/* Card container */
+#cashflow-hero-box {
+  max-width: 850px;
+  background: rgba(38, 33, 33, 0.646);
+  padding: 3rem;
+  border-radius: 1.5rem;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+/* Highlight text */
+.cashflow-highlight {
+  color: #ff8a65;
+  font-weight: 700;
+}
+
+/* Main icon */
+.cashflow-main-icon {
+  font-size: 2.5rem;
+  color: #ff8a65;
+}
+
+.cashflow-light-text {
+  color: #e6d8c8;   /* soft beige */
+  font-weight: 500;
+}
+
+.cashflow-get-started {
+  color: #ff8a65;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cashflow-get-started:hover {
+  color: #ff7043;
+}
+
+/* CTA Button */
+#cashflow-cta-btn {
+  background: #ff8a65;
+  border: none;
+  padding: 0.8rem 2rem;
+  font-size: 1.1rem;
+  border-radius: 50px;
+  transition: all 0.3s ease;
+}
+
+#cashflow-cta-btn:hover {
+  background: #ff7043;
+  transform: translateY(-2px);
+}
+
+.ns{
+    color: peachpuff;
+}
+
+.nav-link:hover {
+    color: peachpuff;
+    border-color: peachpuff;
+}
+
+.nav-link:active {
+  background-color: peachpuff;
+  color: black;
+}
+
+.addbtn {
+    color:peachpuff;
+    font-size: 3rem;
+    color: peachpuff;
+    margin-left:10rem;
+}
+
+.table{
+    width:1000px;
+}
+
+.table, .table th, .table td {
+    border: 1px solid peachpuff;
+    border-collapse: collapse;
+    background-color: black;
+    color: peachpuff;
+    text-align: center;
+}
+
+textarea {
+  width: 300px;
+  height: 120px;
+}
+
+.mx-10 {
+    margin-left:10rem;
+    margin-right:10rem
+}
+
+.btn-chart{
+    color: peachpuff;
+    outline: peachpuff;
+}
+
+.date-cell {
+  white-space: nowrap;
+}
+
+.dark-ip {
+  background-color: black;
+  color: peachpuff;
+}
+
+/* placeholder color */
+.dark-ip::placeholder {
+  color: peachpuff;
+}
+
+.dark-ip::-webkit-calendar-picker-indicator {
+  filter: invert(1);
+  cursor: pointer;
+}
+
+label {
+  margin-right:9px;
+}
+
+#cashflow-hero {
+  position: relative;  
+  min-height: 100vh;
+}
+
+.auth-buttons {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+}
+
+.filter-select{
+  width: 160px;
+  height: 40px;
+  padding: 4px 10px;
+  font-size: 14px;
+  background-color: black;
+  color: peachpuff;
+}
+
+.addbtn{
+  font-size: 30px;
+  color: peachpuff;
+  text-decoration: none;
+}
