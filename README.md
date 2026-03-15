@@ -22,11 +22,11 @@ This project also served as a learning experience in integrating different compo
 
 ## Tech Stack
 
-**Frontend**
+**Frontend:**
 React
 
-**Backend**
+**Backend:**
 Spring Boot
 
-**Database**
+**Database:**
 PostgreSQL
